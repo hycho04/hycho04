@@ -1,21 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="조현영, Hyoun-Young Cho, Frontend Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" role="img" aria-label="Hyoun-Young Cho, Frontend Developer">
 <defs>
-  <linearGradient id="base" x2="1" y2="1"><stop stop-color="#fff9f4"/><stop offset=".55" stop-color="#f6f1ff"/><stop offset="1" stop-color="#edf9f5"/></linearGradient>
-  <radialGradient id="lav"><stop stop-color="#bd92f6" stop-opacity=".72"/><stop offset="1" stop-color="#bd92f6" stop-opacity="0"/></radialGradient>
-  <radialGradient id="mint"><stop stop-color="#76daca" stop-opacity=".65"/><stop offset="1" stop-color="#76daca" stop-opacity="0"/></radialGradient>
-  <radialGradient id="pink"><stop stop-color="#f5abc7" stop-opacity=".6"/><stop offset="1" stop-color="#f5abc7" stop-opacity="0"/></radialGradient>
-  <linearGradient id="skin" x2=".85" y2="1"><stop stop-color="#f3c7ff"/><stop offset=".35" stop-color="#bc90f3"/><stop offset=".68" stop-color="#a9b8fa"/><stop offset="1" stop-color="#73e0d2"/></linearGradient>
-  <linearGradient id="shine" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".65"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-  <pattern id="sparkle" width="15" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".8" fill="white" opacity=".75"/><circle cx="10" cy="11" r=".6" fill="white" opacity=".55"/><circle cx="5" cy="14" r=".4" fill="white" opacity=".65"/></pattern>
-  <path id="blob" d="M770 53 C787 51 797 70 812 74 C828 79 844 67 858 78 C874 91 863 108 872 122 C883 139 901 141 900 159 C899 176 879 183 874 197 C869 214 879 230 865 243 C850 256 832 245 816 253 C801 261 795 281 777 280 C759 279 752 260 735 256 C718 252 701 264 686 252 C671 239 680 220 671 205 C661 188 640 184 641 166 C642 148 662 142 669 126 C675 110 665 94 679 81 C693 68 712 79 727 72 C743 65 753 54 770 53Z"/>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#191528"/><stop offset="1" stop-color="#322343"/></linearGradient>
+  <linearGradient id="body" x2="1" y2="1"><stop stop-color="#e6baff"/><stop offset=".45" stop-color="#a27af6"/><stop offset="1" stop-color="#60e4d4"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#ab84ff" stop-opacity=".5"/><stop offset="1" stop-color="#ab84ff" stop-opacity="0"/></radialGradient>
+  <pattern id="grain" width="13" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".7" fill="white" opacity=".42"/><circle cx="9" cy="12" r=".5" fill="white" opacity=".4"/><circle cx="6" cy="8" r=".4" fill="white" opacity=".3"/></pattern>
+  <path id="shape" d="M770 39 C785 39 787 54 800 58 C812 61 823 49 835 57 C847 65 838 79 847 90 C856 101 870 100 871 114 C872 128 855 132 851 144 C847 156 858 168 848 179 C838 190 825 182 814 190 C803 198 803 213 789 215 C775 217 769 202 756 200 C743 198 734 210 722 204 C709 198 716 182 707 173 C698 163 682 165 680 151 C678 137 693 132 697 120 C701 107 690 96 698 84 C706 72 720 79 730 70 C740 61 737 46 751 42 C758 40 763 39 770 39 Z"/>
 </defs>
-<rect width="960" height="320" rx="20" fill="url(#base)"/>
-<ellipse cx="710" cy="45" rx="270" ry="160" fill="url(#lav)"/><ellipse cx="870" cy="235" rx="230" ry="155" fill="url(#mint)"/><ellipse cx="620" cy="270" rx="180" ry="110" fill="url(#pink)"/>
-<ellipse cx="778" cy="263" rx="100" ry="22" fill="#75618e" opacity=".12"/>
-<use href="#blob" fill="url(#skin)" stroke="#f6e2ff" stroke-width="2"/>
-<use href="#blob" fill="url(#sparkle)"/>
-<path d="M687 119 C709 85 742 83 768 80 C747 91 714 108 691 139Z" fill="url(#shine)" opacity=".7"/>
-<g fill="#fff" transform="rotate(-13 771 158)"><rect x="737" y="135" width="13" height="32" rx="6.5"/><rect x="778" y="135" width="13" height="32" rx="6.5"/></g>
-<g stroke="#9378bd" stroke-width="2" stroke-linecap="round" opacity=".7"><path d="M620 78v18m-9-9h18M918 91v12m-6-6h12"/></g>
-<g font-family="Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"><text x="48" y="62" fill="#735b91" font-size="14" font-weight="700" letter-spacing="3">HYOUN-YOUNG CHO</text><text x="45" y="143" fill="#30243f" font-size="64" font-weight="700" letter-spacing="-3">조현영</text><text x="48" y="195" fill="#443354" font-size="27" font-weight="600">Frontend Developer</text><text x="48" y="241" fill="#695976" font-size="18">UI/UX Design · Planning · Development</text></g>
+<rect width="960" height="250" rx="16" fill="url(#bg)"/>
+<ellipse cx="770" cy="125" rx="185" ry="120" fill="url(#halo)"/>
+<use href="#shape" fill="url(#body)" stroke="#e8caff" stroke-width="1.5"/>
+<use href="#shape" fill="url(#grain)"/>
+<g fill="#fff" transform="rotate(-12 773 123)"><rect x="744" y="107" width="10" height="25" rx="5"/><rect x="774" y="107" width="10" height="25" rx="5"/></g>
+<g fill="#dccaff"><path d="M892 47v14m-7-7h14" stroke="#dccaff" stroke-width="2" stroke-linecap="round"/><circle cx="660" cy="183" r="2.5"/><circle cx="896" cy="174" r="2"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="48" y="57" font-size="13" font-weight="700" letter-spacing="3" fill="#c6aff4">DEVELOPER PORTFOLIO</text><text x="45" y="125" font-size="50" font-weight="700" letter-spacing="-2" fill="#faf5ff">Hyoun-Young Cho</text><text x="48" y="166" font-size="22" fill="#d5c8e6">Frontend Developer</text><text x="48" y="213" font-size="14" letter-spacing="1" fill="#9de5d7">HYOUNYOUNG.DEV</text></g>
 </svg>
