@@ -15,7 +15,8 @@
 
 ## Experience
 
-- **IT’sTIME 10기 기획팀** · 기획 자료실과 운영 양식 정리, 스터디 및 플러스 운영 체계 기획
+- **IT’sTIME 10기 기획팀** · 기획 자료실과 운영 양식 제작, 스터디 및 플러스 운영 체계 기획
+- **SOPT 39기 웹 스터디** · React 상태 관리와 Effect 학습 및 PR 리뷰
 
 ## Tech stack
 
@@ -30,11 +31,7 @@
 | Project | Focus |
 | --- | --- |
 | [Portfolio](https://hyounyoung.dev) | 기획 · UI/UX 디자인 · 프론트엔드 구현 및 배포 |
-| 포짓 | 서비스 출시 심사 제출 및 출시 |
-| [정관장 성장통 해결사](https://github.com/hycho04/jungkwanjang-Growing-Pains-Reliever-test) | 프로젝트 저장소 |
+| [포짓](https://github.com/Team-PoSong/pozit-FE) | 프론트엔드 · 서비스 출시 심사 제출 및 출시 |
+| [온도](https://github.com/ITs-TIME-ONDO/ONDO-FE) | 프론트엔드 |
+| [정관장 성장통 해결사](https://github.com/hycho04/jungkwanjang-Growing-Pains-Reliever-test) | 프로젝트 |
 
-<div align="center">
-
-[**Visit my portfolio ↗**](https://hyounyoung.dev)
-
-</div>
