@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" role="img" aria-label="Hyoun-Young Cho, Frontend Developer">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#191528"/><stop offset="1" stop-color="#322343"/></linearGradient>
+  <linearGradient id="body" x2="1" y2="1"><stop stop-color="#e6baff"/><stop offset=".45" stop-color="#a27af6"/><stop offset="1" stop-color="#60e4d4"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#ab84ff" stop-opacity=".5"/><stop offset="1" stop-color="#ab84ff" stop-opacity="0"/></radialGradient>
+  <pattern id="grain" width="13" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".7" fill="white" opacity=".42"/><circle cx="9" cy="12" r=".5" fill="white" opacity=".4"/><circle cx="6" cy="8" r=".4" fill="white" opacity=".3"/></pattern>
+  <path id="shape" d="M770 39 C785 39 787 54 800 58 C812 61 823 49 835 57 C847 65 838 79 847 90 C856 101 870 100 871 114 C872 128 855 132 851 144 C847 156 858 168 848 179 C838 190 825 182 814 190 C803 198 803 213 789 215 C775 217 769 202 756 200 C743 198 734 210 722 204 C709 198 716 182 707 173 C698 163 682 165 680 151 C678 137 693 132 697 120 C701 107 690 96 698 84 C706 72 720 79 730 70 C740 61 737 46 751 42 C758 40 763 39 770 39 Z"/>
+</defs>
+<rect width="960" height="250" rx="16" fill="url(#bg)"/>
+<ellipse cx="770" cy="125" rx="185" ry="120" fill="url(#halo)"/>
+<use href="#shape" fill="url(#body)" stroke="#e8caff" stroke-width="1.5"/>
+<use href="#shape" fill="url(#grain)"/>
+<g fill="#fff" transform="rotate(-12 773 123)"><rect x="744" y="107" width="10" height="25" rx="5"/><rect x="774" y="107" width="10" height="25" rx="5"/></g>
+<g fill="#dccaff"><path d="M892 47v14m-7-7h14" stroke="#dccaff" stroke-width="2" stroke-linecap="round"/><circle cx="660" cy="183" r="2.5"/><circle cx="896" cy="174" r="2"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="48" y="57" font-size="13" font-weight="700" letter-spacing="3" fill="#c6aff4">DEVELOPER PORTFOLIO</text><text x="45" y="125" font-size="50" font-weight="700" letter-spacing="-2" fill="#faf5ff">Hyoun-Young Cho</text><text x="48" y="166" font-size="22" fill="#d5c8e6">Frontend Developer</text><text x="48" y="213" font-size="14" letter-spacing="1" fill="#9de5d7">HYOUNYOUNG.DEV</text></g>
+</svg>
