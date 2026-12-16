@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Hyoun-Young Cho — Frontend Developer" width="100%">
+<img src="https://raw.githubusercontent.com/hycho04/hycho04/78abb539e4a453f2bc49bc9696d5e02655719726/assets/banner.svg" alt="Hyoun-Young Cho — Frontend Developer" width="100%">
 
 [Portfolio ↗](https://hyounyoung.dev) · [GitHub](https://github.com/hycho04)
 
